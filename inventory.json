@@ -1,0 +1,10 @@
+[
+    {
+        "id": "PRD101",
+        "name": "tripod",
+        "category": "Electronics",
+        "quantity": 10,
+        "price": 75.5,
+        "reorder_level": 3
+    }
+]
